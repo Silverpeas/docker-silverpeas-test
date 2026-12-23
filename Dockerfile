@@ -24,7 +24,7 @@ RUN apt-get update \
     net-tools \
     zip \
     unzip \
-    openjdk-11-jdk \
+    openjdk-21-jdk \
     ffmpeg \
     imagemagick \
     ghostscript \
@@ -71,7 +71,7 @@ ENV LC_ALL ${DEFAULT_LOCALE}
 #
 
 # Set up environment variables for Silverpeas
-ENV JAVA_HOME /usr/lib/jvm/java-11-openjdk-amd64
+ENV JAVA_HOME /usr/lib/jvm/java-21-openjdk-amd64
 ENV SILVERPEAS_HOME /opt/silverpeas
 ENV JBOSS_HOME /opt/wildfly
 
