@@ -75,8 +75,8 @@ ENV JAVA_HOME /usr/lib/jvm/java-11-openjdk-amd64
 ENV SILVERPEAS_HOME /opt/silverpeas
 ENV JBOSS_HOME /opt/wildfly
 
-ARG SILVERPEAS_VERSION=6.5-SNAPSHOT
-ARG WILDFLY_VERSION=34.0.1
+ARG SILVERPEAS_VERSION=6.5
+ARG WILDFLY_VERSION=39.0.1
 
 LABEL org.opencontainers.image.vendor="Silverpeas" \
       org.opencontainers.image.authors="Miguel Moquillon <miguel.moquillon@silverpeas.org>" \
